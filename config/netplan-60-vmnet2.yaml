@@ -1,0 +1,11 @@
+# /etc/netplan/60-vmnet2.yaml on srv-zbx01
+# Second network card (VMnet2, Windows domain network).
+# No gateway on purpose: the default route stays on the NAT card (ens33).
+# File permissions must be 600: sudo chmod 600 /etc/netplan/60-vmnet2.yaml
+network:
+  version: 2
+  ethernets:
+    ens32:
+      dhcp4: false
+      dhcp6: false
+      addresses: [192.168.10.20/24]

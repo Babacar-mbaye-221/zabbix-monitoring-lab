@@ -1,0 +1,7 @@
+# /etc/zabbix/zabbix_agent2.conf on srvlinux01 (only the lines changed)
+# Server: the only address allowed to query the agent
+Server=192.168.5.10
+# ServerActive: where the agent sends its data in active mode
+ServerActive=192.168.5.10
+# Hostname: must match the host name configured in the Zabbix web interface
+Hostname=srvlinux01
